@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #065F46;
+  --secondary: #FEF3C7;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+::selection {
+  background-color: #065F46;
+  color: #FEF3C7;
+}
